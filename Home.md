@@ -1,7 +1,6 @@
 # Notes
 
 ## Action Items
-Current Action Items
  - [ ]  Staging-in and -out *directories*: Map directories as Swift
 variables and let Swift stage them in and out as needed a la files. stage-in works; stage-out is needed.
  - [ ] Provenance: Define exact provenance requirements. Enable Swift provenance and tune it according to the requirements.
