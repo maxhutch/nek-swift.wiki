@@ -1,14 +1,30 @@
 # Notes
 
-Source dependencies:
+## Action Items
+Current Action Items
+ - [ ]  Staging-in and -out *directories*: Map directories as Swift
+variables and let Swift stage them in and out as needed a la files. stage-in works; stage-out is needed.
+ - [ ] Provenance: Define exact provenance requirements. Enable Swift provenance and tune it according to the requirements.
+ - [ ] Parallelism in iterate: Iterate is mainly a sequential construct.
+foreach should be used to parallelize a loop in Swift. That said,
+Ketan to send Max an example of a simple pipeline with parallel
+stages. I see no reason why the iterate construct should add its own sequential constraints.
+ - [ ] Globus Transfer data provider: Play with gridFTP to start with.
+Mike has something close to Globus data provider working. Try it and
+send to Max.
+ - [ ] json reader and writer at Swift level
+  (will address the variadic)
+ - [x] local:local test on Tukey: Test over ssh-tunnel and send over.
 
-nek (https://github.com/maxhutch/nek   branch: simple)
-nek-tools (https://github.com/maxhutch/nek-tools  branch: maxhutch)
-nek-tests (https://github.com/maxhutch/nek-tests )
+### Source dependencies:
+
+ - [nek](https://github.com/maxhutch/nek)
+ - [nek-tools](https://github.com/maxhutch/nek-tools)
+ - [nek-tests](https://github.com/maxhutch/nek-tests) (Testing only)
 
 Clone them all into your home directory.  Adjust paths accordingly.
 
--- Library dependencies:
+### Library dependencies:
 
  - fortran + mpi
  - lapack
@@ -92,8 +108,7 @@ cetus $ /home/ketan/swift-k/dist/swift-svn/bin/swift -config tukey.conf -reduced
 -- Bugzilla access to Max
 -- -- Swift features needed
 - smart job submission
-- json reader and writer at Swift level
-  (will address the variadic)
+- 
 - dir mapping for staging
 - variadic arguments [low prio]
 
@@ -107,7 +122,6 @@ cetus $ /home/ketan/swift-k/dist/swift-svn/bin/swift -config tukey.conf -reduced
 
 -- For going to NERSC from CETUS, one would like to have Swift do file checks, so Globus would be useful as a provider.
 
--- Run from Cetus login node and have a capability to run on Tukey *login* node. (To test)
 
 -- Next steps and action items
 
@@ -121,28 +135,4 @@ cetus $ /home/ketan/swift-k/dist/swift-svn/bin/swift -config tukey.conf -reduced
   -- Identify specific provenance needs
   -- Would it be effective with file paths as string?
 
--- Staging-in and -out *directories*: Map directories as Swift
-variables and let Swift stage them in and out as needed a la files. stage-in works; stage-out is needed. 
 
--- Parallelism in iterate: Iterate is mainly a sequential construct.
-foreach should be used to parallelize a loop in Swift. That said,
-Ketan to send Max an example of a simple pipeline with parallel
-stages. I see no reason why the iterate construct should add its own sequential constraints.
-
--- Provenance: Need to define exact provenance requirements. Enable
-Swift provenance and tune it according to the requirements.
-
--- Globus Transfer data provider: Play with gridFTP to start with.
-Mike has something close to Globus data provider working. Try it and
-send to Max.
-
--- local:local test on Tukey: Test over ssh-tunnel and send over.
-
-
-Current Action Items
-
-1.
-
-2.
-
-3.
