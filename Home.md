@@ -139,3 +139,13 @@ cetus $ /home/ketan/swift-k/dist/swift-svn/bin/swift -config tukey.conf -reduced
 1. 
 2. 
 3. 
+
+#### Outstanding issues
+
+1. Failed to process data: Could not execute /bin/bash: Argument list too long at cscript1031115749905385664.pl line 2789.
+From the coaster's output.  Then, when I rerun the script, submission stalls and the script dies on:
+Caused by: org.globus.cog.abstraction.impl.common.task.TaskSubmissionException: Could not submit job
+Caused by: org.globus.cog.coaster.ProtocolException: Channel error
+Caused by: org.globus.cog.coaster.TimeoutException: Channel timed out. lastTime=150620-010925.143, now=150620-011126.144, channel=http://localhost:52667
+
+This goes away when restarting coasters.
