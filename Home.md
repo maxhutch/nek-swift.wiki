@@ -136,9 +136,11 @@ cetus $ /home/ketan/swift-k/dist/swift-svn/bin/swift -config tukey.conf -reduced
 
 ### Provenance needs
 
-1. 
-2. 
-3. 
+1. Publish a whole bunch of stuff: the inputs: metadata inputs, binary inputs, version of the source code, from within swift. Publish all of the binary output files some of which are also the bin input files and then publish all of the postprocess file, like the png files. There is this directory which we still do not know how to deal with, would like to publish that as well. Everything produced or consumed by this process I would like to publish. Catalog. Like a DAG, everything is a product which has a trace back in this DAG. I would like something that could be led back to its origin and reproduced.
+
+2. Catalog and Visualize Can Swift output DAGs in graphical form: dot library. Useful for an upcoming proposal.
+
+3. In summary, if a user points to a piece of published data and asks how was it produced then we shudbe able to point that out.
 
 #### Outstanding issues
 
